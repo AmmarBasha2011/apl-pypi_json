@@ -1,20 +1,20 @@
 {
-  "name": "pypi_json",
-  "package": "pypi-json",
-  "version": "1.0.0",
-  "title": "مكتبة pypi_json — مكتبة pypi_json للغة APL للغة APL",
-  "description": "مكتبة pypi_json للغة APL. كلمات عربية للغة APL تلف حزمة pypi_json.",
-  "entry": "pypi_json_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pypi-json"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pypi_json"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pypi_json"
+ "name": "pypi_json",
+ "package": "pypi-json",
+ "version": "1.0.0",
+ "title": "مكتبة pypi_json للغة APL",
+ "description": "مكتبة pypi_json للغة APL. كلمات عربية للغة APL تلف حزمة pypi_json.",
+ "entry": "pypi_json_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pypi-json"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pypi_json"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pypi_json"
 }
